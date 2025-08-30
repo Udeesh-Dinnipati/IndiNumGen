@@ -1,0 +1,16 @@
+# Requirements for Mobile Number Generator
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Python Standard Library modules used:
+# - itertools (built-in)
+# - time (built-in)
+# - typing (built-in, Python 3.5+)
+# - os (built-in, if path modifications are made)
+
+# Minimum Python version: 3.6+
+# Recommended Python version: 3.8+
+
+# Note: This requirements.txt file is intentionally minimal
+# as the mobile number generator relies only on Python's
+# standard library for maximum compatibility and performance
